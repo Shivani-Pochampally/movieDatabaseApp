@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background-color: #111827;
+  color: white;
+}
+
+.navbar {
+  background-color: #1f2937;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #facc15;
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  width: 220px;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #facc15;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.page-container {
+  padding: 30px;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.movie-card {
+  background-color: #1f2937;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.movie-image {
+  width: 100%;
+  border-radius: 10px;
+  height: 320px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+.movie-card p {
+  margin-top: 10px;
+}
+
+.movie-card button {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: none;
+  background-color: #facc15;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.pagination button {
+  padding: 10px 16px;
+  border: none;
+  background-color: #facc15;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.details-container {
+  padding: 30px;
+}
+
+.movie-details {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.details-image {
+  width: 300px;
+  border-radius: 12px;
+}
+
+.movie-details p {
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+.cast-card {
+  background-color: #1f2937;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.cast-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cast-card h4 {
+  margin-top: 12px;
+}
+
+.cast-card p {
+  margin-top: 10px;
+}
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .movie-details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .details-image {
+    width: 100%;
+    max-width: 350px;
+  }
+}
