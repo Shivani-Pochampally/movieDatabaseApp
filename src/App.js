@@ -1,30 +1,24 @@
-import {BrowserRouter, Routes, Route} from 'react-router-dom'
+import {BrowserRouter, Route, Switch} from 'react-router-dom'
 
-import Navbar from './components/Navbar'
-
-import Popular from './pages/Popular'
-import TopRated from './pages/TopRated'
-import Upcoming from './pages/Upcoming'
-import MovieDetails from './pages/MovieDetails'
-import SearchResults from './pages/SearchResults'
-
-import './App.css'
+import Popular from './components/Popular'
+import TopRated from './components/TopRated'
+import Upcoming from './components/Upcoming'
+import SearchResults from './components/SearchResults'
+import MovieDetails from './components/MovieDetails'
 
 const App = () => (
   <BrowserRouter>
-    <Navbar />
+    <Switch>
+      <Route exact path="/" component={Popular} />
 
-    <Routes>
-      <Route path="/" element={<Popular />} />
+      <Route exact path="/top-rated" component={TopRated} />
 
-      <Route path="/top-rated" element={<TopRated />} />
+      <Route exact path="/upcoming" component={Upcoming} />
 
-      <Route path="/upcoming" element={<Upcoming />} />
+      <Route exact path="/search" component={SearchResults} />
 
-      <Route path="/movie/:id" element={<MovieDetails />} />
-
-      <Route path="/search/:query" element={<SearchResults />} />
-    </Routes>
+      <Route exact path="/movie/:id" component={MovieDetails} />
+    </Switch>
   </BrowserRouter>
 )
 
